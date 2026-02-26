@@ -4,7 +4,7 @@ A lightweight, single-page case study presentation built with vanilla HTML, CSS,
 
 ## Author
 
-**Amar Khan**
+**Amar Fiaz**
 
 ## Project Structure
 
